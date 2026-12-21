@@ -10,7 +10,7 @@
 |---|---|---|
 | Финансовый учёт | https://katyhagamk-lab.github.io/finuchet/ | `katyhagamk-lab/finuchet` |
 | Организационное поведение | https://katyhagamk-lab.github.io/orgpov-exam-prep/ | `katyhagamk-lab/orgpov-exam-prep` |
-| Операционный менеджмент | скоро, материалов пока нет | — |
+| Операционный менеджмент | https://katyhagamk-lab.github.io/opermen-exam-prep/ (по паролю) | `katyhagamk-lab/opermen-exam-prep` |
 | Управление человеческими ресурсами | https://katyhagamk-lab.github.io/uchr-exam-prep/ (по паролю) | `katyhagamk-lab/uchr-exam-prep` |
 
 ## Как связаны страницы

@@ -114,6 +114,7 @@ a{color:inherit;text-decoration:none}
 .th-pink{background:radial-gradient(70% 60% at 88% 8%,rgba(221,241,27,.55) 0%,transparent 60%),radial-gradient(60% 55% at 40% 60%,#E5336F 0%,#EC5287 46%,transparent 82%),linear-gradient(170deg,#D9487A 0%,#E2557F 45%,#E98AA6 100%)}
 .th-olive{background:radial-gradient(120% 90% at 85% 100%,#C9D865 0%,transparent 60%),radial-gradient(90% 80% at 0% 0%,#2A3311 0%,transparent 70%),linear-gradient(160deg,#36410F 0%,#6E7E2A 60%,#A7B84E 100%)}
 .th-orange{background:radial-gradient(70% 60% at 90% 6%,rgba(255,214,120,.6) 0%,transparent 60%),radial-gradient(70% 60% at 20% 80%,#D9541A 0%,transparent 75%),linear-gradient(160deg,#C2410C 0%,#F4802B 55%,#F8B26A 100%)}
+.th-blue{background:radial-gradient(70% 60% at 88% 8%,rgba(214,232,255,.6) 0%,transparent 60%),radial-gradient(70% 60% at 20% 80%,#2F5FB3 0%,transparent 75%),linear-gradient(160deg,#24457E 0%,#4F7FCC 55%,#9DBEF0 100%)}
 .subj-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .subj-top .chips{display:flex;gap:6px;flex-wrap:wrap}
 .subj h3{margin-top:26px;font-size:clamp(28px,2.8vw,36px);font-weight:450;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
@@ -229,7 +230,9 @@ a{color:inherit;text-decoration:none}
     { id: 'orgpov', title: 'Организационное поведение', kind: 'Экзамен', kindOf: 'экзамена',
       url: '../orgpov-exam-prep/', store: 'orgpov-prep-v1', theme: 'th-olive', ready: true, exam: '',
       what: '15 тем со схемами, 136 заданий в формате StartExam, сливы 2025, пробный экзамен и карточки' },
-    { id: 'opsman', title: 'Операционный менеджмент', ready: false, color: '#7FA8EA' },
+    { id: 'opsman', title: 'Операционный менеджмент', kind: 'Экзамен', kindOf: 'экзамена',
+      url: '../opermen-exam-prep/', store: 'opm-prep-v1', theme: 'th-blue', ready: true, exam: '2026-12-25',
+      what: '14 тем, 780 заданий в формате экзамена, слив с разбором, задачи с решениями, пробный экзамен 28 заданий / 45 минут; вход по паролю' },
     { id: 'hrm', title: 'Управление человеческими ресурсами', kind: 'Экзамен', kindOf: 'экзамена',
       url: '../uchr-exam-prep/', store: 'uchr-prep-v1', theme: 'th-orange', ready: true, exam: '2026-12-22',
       what: '14 тем, 97 вопросов к экзамену с образцами ответов, слив экзамена, пробный экзамен на 45 минут; вход по паролю' }
